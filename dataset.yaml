@@ -1,0 +1,11 @@
+names:
+- ignored
+- swimmer
+- boat
+- jetski
+- life_saving_appliances
+- buoy
+nc: 6
+test: g/test
+train: g/train/images
+val: g/val/images
